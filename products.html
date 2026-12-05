@@ -745,28 +745,28 @@
           </div>
         </div>
 
-        <!-- のど黒 -->
-        <div class="product-card" id="card-nodoguro">
-          <div class="product-img-wrap" onclick="openDetail('nodoguro')">
-            <img src="環日本海のど黒.jpg" alt="環日本海 純米吟醸 のど黒 720ml">
+        <!-- 伊予の薄墨桜 -->
+        <div class="product-card" id="card-usuzumizakura">
+          <div class="product-img-wrap" onclick="openDetail('usuzumizakura')">
+            <img src="伊予の薄墨桜720ml.webp" alt="仁喜多津 伊予の薄墨桜 純米酒 720ml">
           </div>
           <div class="product-body">
             <span class="product-tag" style="background:#1a6336;color:#fff;">新入荷</span>
-            <h3 class="product-name">環日本海 純米吟醸<br>のど黒 720ml</h3>
-            <p class="product-desc-short">島根・浜田 日本海酒造。キリッと辛口で魚料理によく合う純米吟醸。化粧箱入り。</p>
-            <div class="product-price">¥1,765 <small>/本（税込）</small></div>
+            <h3 class="product-name">仁喜多津 伊予の薄墨桜<br>純米酒 720ml</h3>
+            <p class="product-desc-short">愛媛・皆口酒造。伝説の薄墨桜を思わせる淡い純米酒。淡麗すっきり、鯛のお刺身によく合います。</p>
+            <div class="product-price">¥1,705 <small>/本（税込）</small></div>
             <div class="card-qty-row">
-              <button type="button" class="qty-btn" onclick="changeCardQty('nodoguro',-1)">−</button>
-              <span class="qty-num" id="card-qty-nodoguro">1</span>
-              <button type="button" class="qty-btn" onclick="changeCardQty('nodoguro',1)">＋</button>
+              <button type="button" class="qty-btn" onclick="changeCardQty('usuzumizakura',-1)">−</button>
+              <span class="qty-num" id="card-qty-usuzumizakura">1</span>
+              <button type="button" class="qty-btn" onclick="changeCardQty('usuzumizakura',1)">＋</button>
               <span style="font-size:0.78rem;color:var(--color-text-light);">本</span>
             </div>
             <div class="card-subtotal-row">
-              <span class="card-subtotal" id="card-sub-nodoguro">¥1,765</span>
+              <span class="card-subtotal" id="card-sub-usuzumizakura">¥1,705</span>
             </div>
             <div class="card-actions">
-              <button class="btn-cart" onclick="addToCart('nodoguro')">🛒 カートへ</button>
-              <button class="btn-order-now" onclick="openOrderWithQty('nodoguro')">⚡ すぐ注文</button>
+              <button class="btn-cart" onclick="addToCart('usuzumizakura')">🛒 カートへ</button>
+              <button class="btn-order-now" onclick="openOrderWithQty('usuzumizakura')">⚡ すぐ注文</button>
             </div>
           </div>
         </div>
@@ -1576,17 +1576,17 @@ const PRODUCTS = {
     desc: '大阪・交野（かたの）の蔵元「山野酒造」が造る、地元に根ざした日本酒。やわらかな甘口で、毎日の晩酌にちょうどいい一本。寒い季節は燗でどうぞ。ほっこり体が温まります。',
     special: '🌸 大阪・交野市 山野酒造\n1.8L（一升瓶）\nやわらかな甘口・燗向き'
   },
-  nodoguro: {
-    key: 'nodoguro',
-    name: '環日本海 純米吟醸 のど黒 720ml',
-    formalName: '環日本海 純米吟醸 のど黒 720ml（化粧箱入り）',
-    tag: '純米吟醸',
-    price: 1765,
-    img: '環日本海のど黒.jpg',
+  usuzumizakura: {
+    key: 'usuzumizakura',
+    name: '仁喜多津 伊予の薄墨桜 純米酒 720ml',
+    formalName: '仁喜多津 伊予の薄墨桜 純米酒 720ml',
+    tag: '純米酒',
+    price: 1705,
+    img: '伊予の薄墨桜720ml.webp',
     isAlcohol: true,
     isBeer: false,
-    desc: 'キリッとした辛口で旨味とのバランスがよい純米吟醸。蔵元は浜田名物のノドグロ料理との相性をうたっています。黒地に赤いノドグロが描かれた化粧箱入りなので、歳暮や贈り物にも向いています。10〜15℃に冷やして、ノドグロをはじめ魚料理全般とどうぞ。',
-    special: '🐟 島根県浜田市・日本海酒造（1888年創業）\n精米歩合60%・アルコール分14%\n720ml 化粧箱入り｜おすすめ温度：10〜15℃'
+    desc: '伝説の「伊予の薄墨桜」を思わせる、ほんのり淡いボトル。愛媛・松山三井を使った純米酒で、米と米麹だけのやさしい造り。淡麗ですっきりとした味わいで、愛媛の鯛のお刺身によく合います。冷やしても、ぬる燗でも楽しめます。',
+    special: '🌸 愛媛県・皆口酒造（仁喜多津）\n原料米：松山三井（愛媛県産）・精米歩合70%\nアルコール分15.5度・日本酒度+3・濃醇やや辛口'
   }
 };
 
