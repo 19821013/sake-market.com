@@ -771,6 +771,32 @@
           </div>
         </div>
 
+        <!-- 越の寒中梅 -->
+        <div class="product-card" id="card-kanchubai">
+          <div class="product-img-wrap" onclick="openDetail('kanchubai')">
+            <img src="越の寒中梅720ml.webp" alt="越の寒中梅 純米吟醸 720ml">
+          </div>
+          <div class="product-body">
+            <span class="product-tag" style="background:#1a6336;color:#fff;">新入荷</span>
+            <h3 class="product-name">越の寒中梅 純米吟醸<br>720ml</h3>
+            <p class="product-desc-short">新潟・新潟銘醸。県産米100%・精米歩合55%。豊かな旨みと軽快な飲み口。金賞受賞の純米吟醸。</p>
+            <div class="product-price">¥1,600 <small>/本（税込）</small></div>
+            <div class="card-qty-row">
+              <button type="button" class="qty-btn" onclick="changeCardQty('kanchubai',-1)">−</button>
+              <span class="qty-num" id="card-qty-kanchubai">1</span>
+              <button type="button" class="qty-btn" onclick="changeCardQty('kanchubai',1)">＋</button>
+              <span style="font-size:0.78rem;color:var(--color-text-light);">本</span>
+            </div>
+            <div class="card-subtotal-row">
+              <span class="card-subtotal" id="card-sub-kanchubai">¥1,600</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('kanchubai')">🛒 カートへ</button>
+              <button class="btn-order-now" onclick="openOrderWithQty('kanchubai')">⚡ すぐ注文</button>
+            </div>
+          </div>
+        </div>
+
         <div class="product-card" id="card-ichonamiki">
           <div class="product-img-wrap" onclick="openDetail('ichonamiki')">
             <img src="いちょうなみき商品写真.png" alt="いちょうなみき 吟醸酒 720ml">
@@ -1575,6 +1601,18 @@ const PRODUCTS = {
     isBeer: false,
     desc: '大阪・交野（かたの）の蔵元「山野酒造」が造る、地元に根ざした日本酒。やわらかな甘口で、毎日の晩酌にちょうどいい一本。寒い季節は燗でどうぞ。ほっこり体が温まります。',
     special: '🌸 大阪・交野市 山野酒造\n1.8L（一升瓶）\nやわらかな甘口・燗向き'
+  },
+  kanchubai: {
+    key: 'kanchubai',
+    name: '越の寒中梅 純米吟醸 720ml',
+    formalName: '越の寒中梅 純米吟醸 720ml',
+    tag: '純米吟醸',
+    price: 1600,
+    img: '越の寒中梅720ml.webp',
+    isAlcohol: true,
+    isBeer: false,
+    desc: '新潟の厳冬期に低温でじっくりと発酵させた純米吟醸。新潟県産米を100%使用し、精米歩合55%まで磨いたお米から生まれる豊かな旨みと軽快な飲み口が特徴。食中酒としても優秀で、年末年始の食卓やお祝いの席にもおすすめの一本です。',
+    special: '🌾 新潟県小千谷市・新潟銘醸株式会社\n新潟県産米100%使用・精米歩合55%・アルコール分15度\n🏆 ワイングラスでおいしい日本酒アワード2023 プレミアム純米部門 金賞受賞'
   },
   usuzumizakura: {
     key: 'usuzumizakura',
